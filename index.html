@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colombia Turística — Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <span class="hero-label">API · Estadísticas</span>
+      <h1>Colombia <em>Turística</em></h1>
+      <p class="hero-sub">Visualización de datos de atracciones turísticas por ciudad, departamento y tipo</p>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi">
+        <span class="kpi-num" id="k-total">41</span>
+        <span class="kpi-label">Atracciones</span>
+      </div>
+      <div class="kpi-sep"></div>
+      <div class="kpi">
+        <span class="kpi-num" id="k-dept">18</span>
+        <span class="kpi-label">Departamentos</span>
+      </div>
+      <div class="kpi-sep"></div>
+      <div class="kpi">
+        <span class="kpi-num" id="k-cities">28</span>
+        <span class="kpi-label">Ciudades</span>
+      </div>
+      <div class="kpi-sep"></div>
+      <div class="kpi">
+        <span class="kpi-num" id="k-types">7</span>
+        <span class="kpi-label">Tipos</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="dashboard">
+
+    <section class="chart-card card-full">
+      <div class="card-header">
+        <h2>Atracciones por departamento</h2>
+        <span class="badge">18 departamentos</span>
+      </div>
+      <div id="chart-dept"></div>
+    </section>
+
+    <section class="chart-card card-half">
+      <div class="card-header">
+        <h2>Top ciudades</h2>
+        <span class="badge">Top 10</span>
+      </div>
+      <div id="chart-cities"></div>
+    </section>
+
+    <section class="chart-card card-half">
+      <div class="card-header">
+        <h2>Tipos de atracción</h2>
+        <span class="badge">7 categorías</span>
+      </div>
+      <div id="chart-types"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-author">Felipe Jaramillo Tatis</p>
+    <p>Datos obtenidos desde la API de atracciones turísticas de Colombia &mdash; 2025</p>
+  </footer>
+
+  <script src="https://cdn.plot.ly/plotly-2.30.0.min.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
